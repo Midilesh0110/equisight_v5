@@ -223,3 +223,7 @@ Date,Time,Pair,Close_A,Close_B,Master_Signal,Z_Score,Beta,Reason
 2026-12-03,15:14:49,ICICIBANK.NS-SBIN.NS,1643.0,1116.0,HOLD,N/A,N/A,Spread within normal bounds
 2026-12-03,15:14:49,RELIANCE.NS-HINDUNILVR.NS,1335.7,2167.4,HOLD,-2.328,1.021,Pair already active in portfolio
 2026-12-03,15:14:49,KOTAKBANK.NS-BAJFINANCE.NS,517.35,1091.1,HOLD,N/A,N/A,Spread within normal bounds
+2026-12-04,21:06:21,TCS.NS-INFY.NS,,,HOLD,N/A,N/A,Spread within normal bounds
+2026-12-04,21:06:21,ICICIBANK.NS-SBIN.NS,,,HOLD,N/A,N/A,Spread within normal bounds
+2026-12-04,21:06:21,RELIANCE.NS-HINDUNILVR.NS,,,HOLD,N/A,N/A,Spread within normal bounds
+2026-12-04,21:06:21,KOTAKBANK.NS-BAJFINANCE.NS,,,HOLD,N/A,N/A,Spread within normal bounds
