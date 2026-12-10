@@ -11,3 +11,4 @@ id,ticker,entry_date,exit_date,actual_profit,days_held,reason_for_exit
 10,ICICIBANK.NS-SBIN.NS,2026-10-15,2026-10-30,222.4,10,Time Stop (Day 10)
 11,KOTAKBANK.NS-BAJFINANCE.NS,2026-10-30,2026-11-24,7055.4,10,Time Stop (Day 10)
 12,ICICIBANK.NS-SBIN.NS,2026-11-09,2026-12-03,2432.54,10,Time Stop (Day 10)
+13,TCS.NS-INFY.NS,2026-11-24,2026-12-10,5365.66,10,Time Stop (Day 10)
